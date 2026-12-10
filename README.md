@@ -2,9 +2,9 @@
 
 Rozszerzenie Google Chrome dla Windows 10/11 x64. Pobieranie dozwolonych materiałów z YouTube: MP4, MP3, całe playlisty i YouTube Mix (aktualnie załadowane pozycje). Wybór folderu docelowego.
 
-## Pobierz wersję 1.2.6
+## Pobierz wersję 1.2.8
 
-**[Pobierz instalator ZIP](https://github.com/rower4717/YT-Pobieranie/raw/refs/heads/main/YT-Pobieranie-1.2.6.zip)**
+**[Pobierz instalator ZIP](https://github.com/rower4717/YT-Pobieranie/raw/refs/heads/main/YT-Pobieranie-1.2.8.zip)**
 
 1. Rozpakuj ZIP i uruchom `Instaluj.cmd`. Przy pierwszej instalacji pobierane są lokalne komponenty yt-dlp, Deno, FFmpeg i FFprobe.
 2. Otwórz `chrome://extensions/`, włącz tryb dewelopera i kliknij „Załaduj rozpakowane”.
@@ -42,12 +42,14 @@ Kliknij ikonę rozszerzenia na pasku Chrome i „Udostępnij dodatek”. Link pr
 
 ## Informacje
 
+Wersja 1.2.8 usuwa identyfikator YouTube z nazw nowych MP3 i MP4. Pliki o identycznych nazwach nie są nadpisywane. Licznik playlisty i Mix pokazuje liczbę potwierdzonych pozycji po przetworzeniu pliku (także w kolejce). Zachowano instalator z 1.2.6. Sprawdzono CRC plików archiwum, test kompilacji i pobierania na Windows pozostaje do wykonania.
+
 Wersja 1.2.6 dodaje próbę automatycznego wpisania ścieżki w aktywnym oknie wyboru katalogu rozszerzenia Chrome (PL/EN). Nie zatwierdza instalacji, nie zmienia ustawień Chrome. W razie niezgodności okna pozostaje Ctrl+V. Mechanizm działa jedynie przy ręcznym uruchomieniu instalatora. Test na rzeczywistym Windows jest jeszcze wymagany. Pozostałe pliki poza instalatorem, manifestem i instrukcją nie zostały zmienione.
 
 Wersja 1.2.5 zmienia uruchamianie obu zadań harmonogramu na Windows Script Host (`wscript.exe`), który uruchamia PowerShell bez widocznego okna i czeka na zakończenie zadania. Migracja obejmuje również istniejące instalacje. Wymaga dostępnego Windows Script Host i VBScript. Sprawdzono integralność archiwum oraz niezmienność pozostałych plików. Test działania na Windows pozostaje do wykonania.
 
 Kod źródłowy znajduje się w ZIP-ie. Pierwsza instalacja rozszerzenia wymaga ręcznego załadowania w Chrome. Wersja 1.2.4 rozdziela menu pojedynczego materiału i całej playlisty. Sprawdzono składnię JavaScript, zakres obu menu, przekazywanie zakresu pobierania i integralność ZIP. Instalator, aktualizator, host i pozostałe pliki poza manifestem, content.js oraz instrukcją nie zostały zmienione. Test na rzeczywistym YouTube pozostaje do wykonania.
 
-[Wersja 1.2.5](https://github.com/rower4717/YT-Pobieranie/blob/main/YT-Pobieranie-1.2.5.zip) · [Wersja 1.2.4](https://github.com/rower4717/YT-Pobieranie/blob/main/YT-Pobieranie-1.2.4.zip) · [Wersja 1.2.3](https://github.com/rower4717/YT-Pobieranie/blob/main/YT-Pobieranie-1.2.3.zip) · [Wersja 1.2.2](https://github.com/rower4717/YT-Pobieranie/blob/main/YT-Pobieranie-1.2.2.zip) · [Wersja 1.2.1](https://github.com/rower4717/YT-Pobieranie/blob/main/YT-Pobieranie-1.2.1.zip) · [Wersja 1.2.0](https://github.com/rower4717/YT-Pobieranie/blob/main/YT-Pobieranie-1.2.0.zip)
+[Wersja 1.2.6](https://github.com/rower4717/YT-Pobieranie/blob/main/YT-Pobieranie-1.2.6.zip) · [Wersja 1.2.5](https://github.com/rower4717/YT-Pobieranie/blob/main/YT-Pobieranie-1.2.5.zip) · [Wersja 1.2.4](https://github.com/rower4717/YT-Pobieranie/blob/main/YT-Pobieranie-1.2.4.zip) · [Wersja 1.2.3](https://github.com/rower4717/YT-Pobieranie/blob/main/YT-Pobieranie-1.2.3.zip) · [Wersja 1.2.2](https://github.com/rower4717/YT-Pobieranie/blob/main/YT-Pobieranie-1.2.2.zip) · [Wersja 1.2.1](https://github.com/rower4717/YT-Pobieranie/blob/main/YT-Pobieranie-1.2.1.zip) · [Wersja 1.2.0](https://github.com/rower4717/YT-Pobieranie/blob/main/YT-Pobieranie-1.2.0.zip)
 
 Używaj tylko do materiałów, które masz prawo pobrać zgodnie z zasadami YouTube.
