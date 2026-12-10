@@ -2,14 +2,14 @@
 
 Rozszerzenie Google Chrome dla Windows 10/11 x64. Pobieranie dozwolonych materiałów z YouTube: MP4, MP3, całe playlisty i YouTube Mix (aktualnie załadowane pozycje). Wybór folderu docelowego.
 
-## Pobierz wersję 1.2.3
+## Pobierz wersję 1.2.4
 
-**[Pobierz instalator ZIP](https://github.com/rower4717/YT-Pobieranie/raw/refs/heads/main/YT-Pobieranie-1.2.3.zip)**
+**[Pobierz instalator ZIP](https://github.com/rower4717/YT-Pobieranie/raw/refs/heads/main/YT-Pobieranie-1.2.4.zip)**
 
 1. Rozpakuj ZIP i uruchom `Instaluj.cmd`. Przy pierwszej instalacji pobierane są lokalne komponenty yt-dlp, Deno, FFmpeg i FFprobe.
 2. Otwórz `chrome://extensions/`, włącz tryb dewelopera i kliknij „Załaduj rozpakowane”.
 3. Wskaż katalog `%LOCALAPPDATA%\YT-Pobieranie\extension` — instalator pokazuje pełną ścieżkę i kopiuje ją do schowka. Nie wybieraj katalogu z rozpakowanego ZIP-a ani z Pobranych.
-4. Odśwież YouTube. Ikona pobierania znajduje się w odtwarzaczu i nagłówku playlisty.
+4. Odśwież YouTube. Ikona w odtwarzaczu służy wyłącznie do pobrania bieżącego materiału (MP4/MP3), a ikona w nagłówku playlisty wyłącznie do pobrania całej listy (MP4/MP3).
 
 ## Przejście z 1.2.0 lub 1.2.1 bez zamykania Chrome
 
@@ -26,7 +26,7 @@ if ($s.Contains($old)) {
 Get-ScheduledTask -TaskName 'YT-Pobieranie-Aktualizacja-*' | Start-ScheduledTask
 ```
 
-Harmonogram sam pobierze i zainstaluje aktualizację. Gdy wersja na dysku będzie 1.2.3, na stronie `chrome://extensions/` kliknij ikonę odświeżenia na kafelku dodatku, jeżeli jest załadowany ze stałego katalogu. Jeśli źródłem jest folder Pobrane, załaduj go ponownie z `%LOCALAPPDATA%\YT-Pobieranie\extension`. Odśwież również dotychczas otwarte karty YouTube. Nie zamykaj całego Chrome.
+Harmonogram sam pobierze i zainstaluje aktualizację. Gdy wersja na dysku będzie 1.2.4, na stronie `chrome://extensions/` kliknij ikonę odświeżenia na kafelku dodatku, jeżeli jest załadowany ze stałego katalogu. Jeśli źródłem jest folder Pobrane, załaduj go ponownie z `%LOCALAPPDATA%\YT-Pobieranie\extension`. Odśwież również dotychczas otwarte karty YouTube. Nie zamykaj całego Chrome.
 
 ## Pobieranie w tle
 
@@ -42,8 +42,8 @@ Kliknij ikonę rozszerzenia na pasku Chrome i „Udostępnij dodatek”. Link pr
 
 ## Informacje
 
-Kod źródłowy znajduje się w ZIP-ie. Pierwsza instalacja rozszerzenia wymaga ręcznego załadowania w Chrome. Wersja 1.2.3 dodaje osobne okno instalatora z pełną ścieżką i przyciskiem kopiowania. Sprawdzono integralność ZIP, zachowanie identyfikatora oraz niezmienność kodu pobierania i aktualizatora. Test nowego okna i automatycznego przeładowania na Windows pozostaje do wykonania.
+Kod źródłowy znajduje się w ZIP-ie. Pierwsza instalacja rozszerzenia wymaga ręcznego załadowania w Chrome. Wersja 1.2.4 rozdziela menu pojedynczego materiału i całej playlisty. Sprawdzono składnię JavaScript, zakres obu menu, przekazywanie zakresu pobierania i integralność ZIP. Instalator, aktualizator, host i pozostałe pliki poza manifestem, content.js oraz instrukcją nie zostały zmienione. Test na rzeczywistym YouTube pozostaje do wykonania.
 
-[Wersja 1.2.2](https://github.com/rower4717/YT-Pobieranie/blob/main/YT-Pobieranie-1.2.2.zip) · [Wersja 1.2.1](https://github.com/rower4717/YT-Pobieranie/blob/main/YT-Pobieranie-1.2.1.zip) · [Wersja 1.2.0](https://github.com/rower4717/YT-Pobieranie/blob/main/YT-Pobieranie-1.2.0.zip)
+[Wersja 1.2.3](https://github.com/rower4717/YT-Pobieranie/blob/main/YT-Pobieranie-1.2.3.zip) · [Wersja 1.2.2](https://github.com/rower4717/YT-Pobieranie/blob/main/YT-Pobieranie-1.2.2.zip) · [Wersja 1.2.1](https://github.com/rower4717/YT-Pobieranie/blob/main/YT-Pobieranie-1.2.1.zip) · [Wersja 1.2.0](https://github.com/rower4717/YT-Pobieranie/blob/main/YT-Pobieranie-1.2.0.zip)
 
 Używaj tylko do materiałów, które masz prawo pobrać zgodnie z zasadami YouTube.
